@@ -3,9 +3,9 @@ class Idol < Formula
     homepage "https://henrilefebvre.com/idol"
     
     on_macos do
-        url "https://github.com/hlefebvr/idol/releases/download/0.11.4/idol-0.11.4-macos-arm64.tar.gz"
-        sha256 "6e0ec5698aabd0840e37e98e8aa0e4d6370be3bc0ab41dc533302407c4207caa"
-        version "0.11.4"
+        url "https://github.com/hlefebvr/idol/releases/download/0.11.5/idol-0.11.5-macos-arm64.tar.gz"
+        sha256 "c204710ce918fe9397344a74919e6da53d212a7e35b507b4653d3f43d110c0fd"
+        version "0.11.5"
     end
 
     #on_linux do
